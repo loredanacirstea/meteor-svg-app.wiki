@@ -93,10 +93,25 @@ For complex paths (with curves):
 
 * click item + press simplify: transform curves into multiple straight lines - number of points shown in the upper left corner of the screen
 
-#### Item Source
-### Item Iteractions
-#### Morphing
+### Item Iteractions (Actions submenu from controls menu)
+
+2 or > different items: 
+* click items + press group / Alt+G: create a group containing the selected items
+
+2 simple paths (boolean operations):
+* click items + press union: creates another item from the union of the paths
+* click items + press difference: creates another item from the difference of the paths
+* click items + press xor: creates another item from the xor of the paths
+* click items + press intersection: creates another item from the intersection of the paths
+
+#### Morphing 2 Paths
+
+* morph frames: Shift+ click items + select morph type (morphopt) + mouse drag morph position (morphpos) -> first clicked item = source, second clicked item = destination; 
+
 #### Animation
+
+(!) Multiple types of animation between simple paths, based on the morph feature
+
 ## Groups
 ### Group Types
 ### Editing Groups
