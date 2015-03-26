@@ -115,13 +115,52 @@ For complex paths (with curves):
 
 ## Groups
 ### Group Types
+
+* layer
+* simple group
+
 ### Editing Groups
 #### Group Transform
-#### Group Position
+
+Neutral matrix values: 1,0,0,1,0,0. Value meaning:
+1. scale on x axis
+2. skew on x axis
+3. skew on y axis
+4. scale on y axis
+5. translate on x axis
+6. translate on y axis
+
+click group / click item from group + Alt+Up Arrow -> Transform submenu from controls menu:
+* press reset: reset matrix to neutral values
+* edit matrix string + press Enter
+* edit / mouse click input box + drag up-down for changing individual matrix values
+
 #### Group Operations
-#### Group Source
+
+click group / click item from group + Alt+Up Arrow :
+* press source: view and edit svg source for group and items/groups under it
+* press clone / Alt+C: clones group and items/groups under it
+* press delete / Alt+D: deletes group and items/groups under it
+* press toFront/ Alt+F: brings group to overlap all other items and groups (!)
+* press toBack / Alt+B: sends group to back, under all other items and groups (!)
+* press toGroup / Alt+Up Arrow: select parent group, if not a layer
+* press ungroup / Alt+U: deletes group and moves elements under the deleted group's parent
+* press lockgroup / Alt+L: locks group for simultaneously moving the items under it 
+
+#### Layer Operations
+
+* 
+
 ## Files
 ### File Types
+
+* svg
+* png
+* jpeg
+* javascript
+* css
+* text/plain
+
 ### Editing Files
 #### File Source
 ### File Permissions
