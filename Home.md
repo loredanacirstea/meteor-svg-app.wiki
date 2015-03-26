@@ -188,6 +188,8 @@ Actions submenu
 
 ## In Plan
 
+* release version 0.0.5 with faster loading and interaction time
+* export file / item / group as png
 * 2D animation
 * mobile app (tablets, phones)
 * download all personal works in all formats
