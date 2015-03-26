@@ -149,7 +149,14 @@ click group / click item from group + Alt+Up Arrow :
 
 #### Layer Operations
 
-* 
+Layers are shown as pale colored rectangles, on the right of the screen
+
+* click layer: show only items on that layer
+* double click layer: hide layer from main view
+* Shift+click layer: delete layer and all items/groups under it
+* double click right upper layer (white): create new layer
+* click right upper layer (white): shows all layers
+* click item + click layer: move item on clicked layer
 
 ## Files
 ### File Types
@@ -162,9 +169,22 @@ click group / click item from group + Alt+Up Arrow :
 * text/plain
 
 ### Editing Files
-#### File Source
+
+#### File Info
+
+Info submenu: creator, resolution, hierarchical path, file title, edit permissions, browse file in File Browser, reload file, reset view (reset zoom to neutral level).
+
 ### File Permissions
+
+Info submenu. Add email addresses separated by a comma: ,
+The email addresses must have an oroboro account.
+
 ### File Operations
+
+Actions submenu
+* press source: view and edit svg source
+* saveNew: makes a copy of the entire file and opens the new file in another tab
+* addElement: adds a public database element to the file
 
 ## In Plan
 
