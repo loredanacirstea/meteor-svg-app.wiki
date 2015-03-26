@@ -34,6 +34,12 @@ We are building a design community focused on empowering collaboration and reusa
 
 # Oroboro Editor
 
+General Features:
+* zoom in and out by mouse
+* pan by clicking the white background and dragging it
+* lock pan&zoom by clicking the lock icon - bottom right corner
+* minimap of the document(file) and the canvas (white background) in the bottom right corner
+
 ## Items
 ### Item Types
 
