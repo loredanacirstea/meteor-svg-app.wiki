@@ -1,4 +1,5 @@
 Welcome to the Oroboro wiki!
+(!) - in work
 
 # General Considerations
 
@@ -46,8 +47,52 @@ We are building a design community focused on empowering collaboration and reusa
 
 ### Editing Items
 #### Item Appearance
+
+* fill: color, opacity
+* stroke: color, width, dasharray, linecap, linejoin, opacity
+* general opacity
+
 #### Item Position
+
+* controls menu: exact control with pixel numeric values: x,y coordinates, center coordinates, width, height, rotation angle.
+* by mouse: drag item, drag selector circles for changing dimensions, Shift + drag for maintaining ratio.
+* 3D perspective: after selecting an element, click on the right bottom button or press Alt+3. Shift+drag for maintaining ratio.
+
+#### Fine Tuning Paths
+
+Point control by mouse (after selecting an element, click on the left bottom button or press Alt+P): 
+* dragging
+* deleting - double click on black point
+* creating new simple point (straight line) - click on white midd point
+* creating a new curve point (2 curves) - Shift + click on white midd point
+* delete curve - double click on one of the orange attractors
+
+Point control from controls menu (Points submenu) (!) - each point can be moved at the provided coordinates.
+
 #### Item Operations
+
+**in the controls menu, the operations are under the Actions submenu; some of them have keyboard shortcuts
+
+* click item + press source: view and edit svg source
+* click item + press clone / Alt+C: clone item inside the document
+* click item + press delete / Alt+D: delete item from the document
+* click item + press toFront / Alt+F: bring item to front, overlapping the other items (!)
+* click item + press toBack / Alt+B: send item to back, being overlapped by all other items (!)
+* click item + press toGroup / Alt+Up Arrow: select group containing the item if not a layer.
+* click item + press group / Alt+G: create a group containing only the selected item
+
+For any path:
+
+* click item + press closeOpen: close / open paths
+* click item + press mirrorH: flip item horizontally
+* click item + press mirrorV: flip item vertically
+* click item + press reverse: reverse order of path points
+* click item + press splitPaths: separate subpaths to form separate items
+
+For complex paths (with curves):
+
+* click item + press simplify: transform curves into multiple straight lines - number of points shown in the upper left corner of the screen
+
 #### Item Source
 ### Item Iteractions
 #### Morphing
@@ -69,6 +114,6 @@ We are building a design community focused on empowering collaboration and reusa
 ## In Plan
 
 * 2D animation
-* mobile (tablets, phones) compatibility
+* mobile app (tablets, phones)
 * download all personal works in all formats
 * integration with the vectorial fractals creator
